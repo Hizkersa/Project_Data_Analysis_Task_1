@@ -1,0 +1,11 @@
+Topic #,LDA topic,LDA documents,NMF topic,NMF documents
+1,Card Charges,9465,Credit Reporting,10188
+2,Credit Reporting Information,6206,Late Payments,14123
+3,Account and Customer Calls,15812,Account Issues,15195
+4,Loans and Mortgages,10134,Debt Collection,15112
+5,Bank and Card Accounts,8144,Credit Inquiries,5086
+6,Credit Reporting,17148,Fraudulent Charges and Disputes,4723
+7,Inquiries and Letters,5216,Identity Theft,6571
+8,Debt Collection Calls,15346,Credit Disputes,13793
+9,Credit Accounts and Debts,25472,Banking and Card Issues,24614
+10,Late Payments and Fees,11733,Loans and Mortgages,15271

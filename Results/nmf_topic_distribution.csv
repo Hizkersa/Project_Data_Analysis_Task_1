@@ -1,0 +1,11 @@
+topic,topic_name,main_product,documents,percentage
+1,Credit Reporting,credit_reporting,10188,8.171580737271006
+2,Late Payments,credit_reporting,14123,11.327761557958228
+3,Account Issues,credit_reporting,15195,12.187590233886233
+4,Debt Collection,debt_collection,15112,12.121017677820912
+5,Credit Inquiries,credit_reporting,5086,4.079373736725593
+6,Fraudulent Charges and Disputes,credit_reporting,4723,3.788219063813404
+7,Identity Theft,credit_reporting,6571,5.270461035002727
+8,Credit Disputes,credit_reporting,13793,11.06307549167442
+9,Banking and Card Issues,credit_card,24614,19.742372228817093
+10,Loans and Mortgages,mortgages_and_loans,15271,12.248548237030382

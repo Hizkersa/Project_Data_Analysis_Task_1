@@ -1,0 +1,11 @@
+topic,topic_name,main_product,documents,percentage
+1,Card Charges,credit_card,9465,7.591677628412846
+2,Credit Reporting Information,credit_reporting,6206,4.977702204113061
+3,Account and Customer Calls,retail_banking,15812,12.68247296993808
+4,Loans and Mortgages,mortgages_and_loans,10134,8.12826847187911
+5,Bank and Card Accounts,retail_banking,8144,6.532131284288877
+6,Credit Reporting,credit_reporting,17148,13.75405049889313
+7,Inquiries and Letters,credit_reporting,5216,4.1836440052616375
+8,Debt Collection Calls,debt_collection,15346,12.308704161185794
+9,Credit Accounts and Debts,credit_reporting,25472,20.430556001154994
+10,Late Payments and Fees,mortgages_and_loans,11733,9.410792774872471

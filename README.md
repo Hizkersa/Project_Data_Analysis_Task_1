@@ -46,6 +46,7 @@ Open the notebooks in the `Src/` folder and run them in order:
 - `02_text_preprocessing.ipynb` – Text preprocessing
 - `03_vectorization_and_topic_modeling.ipynb` – Vectorization and topic modeling
 
+Important: Notebook 02 generates and saves the processed dataset (processed_complaints.pkl) in the Results/ folder. This file is required by Notebook 03 and is generated automatically during preprocessing. It is not included in the repository due to its file size.
 
 ### Methodology
 

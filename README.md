@@ -49,12 +49,6 @@ Important: Notebook `02_text_preprocessing.ipynb` generates and saves the proces
 
 ### Methodology
 
-The analysis is divided into three notebooks:
+Data was cleaned to remove missing, duplicate and anonymization placeholder entries. Text was then tokenized, converted into its base form and further filtered. The resulting dataset contains 124,676 complaints.
 
-- Setup and Exploratory Data Analysis: Examines the dataset structure, missing values, duplicate records, text length and word frequencies.
-
-- Text Preprocessing: Removes missing narratives and exact duplicates within the same product category. It also removes anonymization placeholders (xxx, xxxx...), tokenizes the text, removes stopwords while retaining negations, applies lemmatization and filters out terms appearing in fewer than five documents. The processed dataset contains 124,676 complaints.
-
-- Vectorization and Topic Modeling: Converts the narratives into BoW and TF-IDF representations. LDA is trained on BoW, while NMF is trained on TF-IDF. Both models use 10 topics. The topics are interpreted using their most frequent or relevant terms. Their document assignments are also compared with the original product categories using Normalized Mutual Information (NMI), and the assignments of both models are compared with each other.
-
-Topic labels were assigned manually based on the terms associated with each topic. LDA uses BoW, while NMF uses TF-IDF, so their differences cannot be attributed to the algorithms alone. The number of topics was set to 10 for both models. It was not selected through a systematic optimization process. WordNet lemmatization was applied without part of speech tagging, which can affect how some words are reduced to their base forms.
+Topic modelling was conducted using LDA with BoW and NMF with TF-IDF. Different numbers of topics were tested and assessed using UMass coherence and topic diversity. Based on this evaluation, 10 topics were selected for both models. Topics were manually labelled and then compared using NMI and an overlap analysis.

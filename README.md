@@ -1,7 +1,5 @@
 ## Data Analysis Task 1: Use NLP techniques to analyze a collection of texts
 
-Project developed for the course CSEBDSEDA02 at IU International University.
-
 This project uses Natural Language Processing (NLP) to explore a collection of consumer complaints and identify recurring topics in the texts. It compares two topic modeling approaches, Latent Dirichlet Allocation (LDA) with Bag of Words (BoW), and Non-negative Matrix Factorization (NMF) with TF-IDF.
 
 ### Dataset
@@ -15,8 +13,9 @@ Download `complaints_processed.csv` from the Kaggle link above and place it in t
 ```text
 Project Data Analysis Task 1/
 ├── Data/
-│   └── complaints_processed.csv
+│   └── .gitkeep
 ├── Results/
+│   └── ...
 ├── Src/
 │   ├── 01_setup_and_eda.ipynb
 │   ├── 02_text_preprocessing.ipynb
@@ -28,7 +27,7 @@ Project Data Analysis Task 1/
 
 ### Running the notebooks
 
-The project uses Python 3.12. (Check requirements.txt).
+The project uses Python 3.12. (Details in requirements.txt).
 
 Clone the repository and install the required packages:
 
@@ -46,7 +45,7 @@ Open the notebooks in the `Src/` folder and run them in order:
 - `02_text_preprocessing.ipynb` – Text preprocessing
 - `03_vectorization_and_topic_modeling.ipynb` – Vectorization and topic modeling
 
-Important: Notebook 02 generates and saves the processed dataset (processed_complaints.pkl) in the Results/ folder. This file is required by Notebook 03 and is generated automatically during preprocessing. It is not included in the repository due to its file size.
+Important: Notebook `02_text_preprocessing.ipynb` generates and saves the processed dataset (processed_complaints.pkl) in the Results/ folder. This file is required by Notebook 03 and is generated automatically during preprocessing. It is not included in the repository due to its file size.
 
 ### Methodology
 
